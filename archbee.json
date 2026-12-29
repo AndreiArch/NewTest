@@ -15,5 +15,6 @@
       }
     ]
   },
-  "shadowDocs": []
+  "shadowDocs": [],
+  "autoMerge": false
 }
